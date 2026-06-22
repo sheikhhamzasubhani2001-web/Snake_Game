@@ -1,0 +1,101 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    background-color: #0a0a0a;
+    color: #fff;
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 100vh;
+    overflow: hidden;
+}
+
+.game-container {
+    text-align: center;
+    position: relative;
+}
+
+.header {
+    margin-bottom: 20px;
+}
+
+h1 {
+    font-size: 3rem;
+    letter-spacing: 5px;
+    color: #00ff41;
+    text-shadow: 0 0 10px #00ff41, 0 0 20px #00ff41;
+    margin-bottom: 10px;
+}
+
+.score-board {
+    font-size: 1.5rem;
+    color: #ffff00;
+    text-shadow: 0 0 5px #ffff00;
+}
+
+#gameCanvas {
+    background-color: #000;
+    border: 4px solid #00ff41;
+    box-shadow: 0 0 15px #00ff41, inset 0 0 15px #00ff41;
+    display: block;
+}
+
+.controls-hint {
+    margin-top: 20px;
+    color: #888;
+    text-transform: uppercase;
+    font-size: 0.9rem;
+    letter-spacing: 2px;
+}
+
+#game-over {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    background: rgba(0, 0, 0, 0.9);
+    padding: 40px;
+    border: 2px solid #ff0000;
+    box-shadow: 0 0 30px #ff0000;
+    text-align: center;
+    z-index: 10;
+}
+
+#game-over.hidden {
+    display: none;
+}
+
+#game-over h2 {
+    color: #ff0000;
+    font-size: 2.5rem;
+    margin-bottom: 20px;
+    text-shadow: 0 0 10px #ff0000;
+}
+
+#game-over p {
+    font-size: 1.2rem;
+    margin-bottom: 30px;
+}
+
+#game-over button {
+    background: transparent;
+    border: 2px solid #00ff41;
+    color: #00ff41;
+    padding: 10px 30px;
+    font-size: 1.1rem;
+    cursor: pointer;
+    transition: all 0.3s ease;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+}
+
+#game-over button:hover {
+    background: #00ff41;
+    color: #000;
+    box-shadow: 0 0 15px #00ff41;
+}
